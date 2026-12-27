@@ -13,7 +13,7 @@ Python -> FastAPI -> SQL -> GenAI / RAG -> Agents -> AWS / Azure -> Production
 - Day 5 - Lists, Append, Loop on List
 - Day 6 - Functions, def, return vs print
 - Day 7 - Dictionary, get(), items() loop
-
+- Day 8 - Day 8 - Nested Dictionary + List of Dictionaries
 ## Current Status
 Learning 2 hours daily in work breaks. Updating code daily.
 Started: December 2026
